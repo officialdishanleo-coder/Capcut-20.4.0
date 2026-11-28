@@ -1,16 +1,64 @@
-[
-  {
-    "id": "6d95fal7c7e40bea",
-    "username": "dpmods",
-    "password": "dpmods",
-    "expiresAt": "2025-12-31",
-    "allowOffline": true
+{
+  "config": {
+    "admin_link": "https://t.me/dp_mods",
+    "background_images": [
+      "https://4kwallpapers.com/images/walls/thumbs_3t/27615.jpg",
+      "https://4kwallpapers.com/images/walls/thumbs_3t/26691.jpg"
+    ],
+    "banned_devices": {
+      "a1b2c3d4e5f6a7b8": "Memory patching detected via GameGuardian.",
+      "f9e8d7c6b5a43210": "Multiple failed brute-force attempts."
+    },
+    "default_ban_message": "Hardware ID blacklisted. Unauthorized modification detected.",
+    "show_dialog": true,
+    "trial": {
+      "duration_mins": 10,
+      "is_active": false
+    },
+    "ui_texts": {
+      "badge_id": "HWID",
+      "badge_key": "LICENSE",
+      "btn_admin": "Support",
+      "btn_copy": "COPY",
+      "btn_login": "AUTHENTICATE",
+      "btn_paste": "PASTE",
+      "btn_trial": "Free Trial",
+      "footer_text": "SECURE • ENCRYPTED • DPMODS V2",
+      "key_hint": "Enter VIP Access Token",
+      "subtitle": "Advanced Cryptographic Authentication",
+      "title_neon": "Panel",
+      "title_white": "DPMods"
+    },
+    "update": {
+      "btn_text": "DOWNLOAD FIX",
+      "message": "A mandatory security protocol update is required to continue.",
+      "status": false,
+      "title": "SECURITY PATCH v2.5",
+      "url": "https://t.me/dp_mods"
+    }
   },
-  {
-    "id": "android_device_id_2",
-    "username": "user2",
-    "password": "pass2",
-    "expiresAt": "2025-11-30",
-    "allowOffline": false
+  "keys": {
+    "DPMODS-VIP-DUAL-DEVICE-X9": {
+      "devices": {
+        "d6e6e8cfc0be0934": true,
+        "ede91b447b8d4098": true
+      },
+      "duration_days": 60,
+      "expiry_time": 1800000000,
+      "max_devices": 3
+    },
+    "DPMODS-VIP-FH0R-W3PD-NX67": {
+      "devices": {
+        "4e324dcf9de48e4c": true
+      },
+      "duration_days": 10,
+      "expiry_time": 1793704610,
+      "max_devices": 1
+    }
+  },
+  "trials": {
+    "87d7ea7faf897f9f": 179,
+    "c4a3b2d1e5f69870": 1792610000,
+    "efd546b582bf9163": 1792784165
   }
-]
+}
